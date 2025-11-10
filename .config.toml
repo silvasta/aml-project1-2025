@@ -1,0 +1,11 @@
+[paths]
+data_root = "data"
+
+[files]
+x_name = "X_train.csv"
+y_name = "y_train.csv"
+t_name = "X_test.csv"
+
+[format]
+timestamp = "%Y-%m-%d_%H-%M-%S"
+datestamp = "%y%m%d"
